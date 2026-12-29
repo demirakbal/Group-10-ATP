@@ -6,6 +6,8 @@ This [NetLogo model](atp_code_g10.nlogox) follows 100 simulated people through 7
 
 Group 10 · Agent Technology Practical · University of Groningen · 2026–2027
 
+[Read the final report (PDF, 25 pages)](atp_report_g10.pdf)
+
 ## Try it in two runs
 
 1. Download [atp_code_g10.nlogox](atp_code_g10.nlogox) and open it in **NetLogo 7.0.4**, the version used for the project.
@@ -65,4 +67,4 @@ To check the table above, run `skill-delegation-trajectories`, filter for `ai-ca
 
 Both experiments record `run-seed`. Keep it with the exported results. Delegation values in the export are fractions from 0 to 1. Multiply by 100 for percentages. Each run is one independent repetition, so the 701 observations within a trajectory belong together. New seeds can give different averages.
 
-The repository contains the model, interface and experiment definitions in one file. The original run exports and full group report are outside the repository.
+The repository contains the model, interface and experiment definitions in one file. The [final report](atp_report_g10.pdf) includes the methods, figures and limitations. The original run exports are outside the repository.
